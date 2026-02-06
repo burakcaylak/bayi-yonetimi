@@ -1,0 +1,137 @@
+.bayi-block {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.turkiye-map-wrap {
+  position: relative;
+}
+
+.turkiye-map svg {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.turkiye-map .il {
+  fill: #2b2b2b;
+  stroke: #4b4b4b;
+  stroke-width: 0.5;
+  transition: fill 0.3s ease;
+  cursor: pointer;
+}
+
+.turkiye-map .il.has-dealer {
+  fill: #2b6ee0;
+}
+
+.turkiye-map .il.no-dealer {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.turkiye-map .il.active {
+  fill: #fcc908;
+}
+
+.turkiye-map .il:hover {
+  fill: #ffd84a;
+}
+
+.map-tooltip {
+  position: absolute;
+  background: rgba(0, 0, 0, 0.85);
+  color: #fff;
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  pointer-events: none;
+  opacity: 0;
+  transform: translate(-50%, -100%);
+  transition: opacity 0.15s ease;
+  white-space: nowrap;
+}
+
+.map-tooltip.is-visible {
+  opacity: 1;
+}
+
+.map-label {
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  padding: 6px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  pointer-events: none;
+}
+
+@media (max-width: 768px) {
+  .map-label {
+    position: static;
+    margin: 8px 0 0;
+    display: inline-block;
+  }
+}
+
+.bayi-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(260px, 1fr));
+  gap: 12px 24px;
+}
+
+.bayi-filter {
+  margin: 12px 0 16px;
+}
+
+.bayi-filter input {
+  width: 100%;
+  max-width: 420px;
+  padding: 10px 12px;
+  border-radius: 8px;
+  border: 1px solid #2a2a2a;
+  background: #0c0c0c;
+  color: #fff;
+}
+
+.bayi-filter input::placeholder {
+  color: #777;
+}
+
+.bayi-list li {
+  display: none;
+  padding: 14px;
+  border: 1px solid #2a2a2a;
+  border-radius: 10px;
+  background: #111;
+  color: #fff;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+}
+
+.bayi-route {
+  display: inline-block;
+  margin-top: 8px;
+  color: #fcc908;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+.bayi-route:hover {
+  text-decoration: underline;
+}
+
+.bayi-list li.is-visible {
+  display: block;
+}
+
+@media (max-width: 768px) {
+  .bayi-list {
+    grid-template-columns: 1fr;
+  }
+}

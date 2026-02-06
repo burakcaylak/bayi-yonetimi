@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Bayiler 1.0.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: en_US\n"
+
+msgid "Türkiye Haritası (SVG)"
+msgstr "Turkey Map (SVG)"
+
+msgid "SVG içeriğini buraya yapıştırın (inline SVG)."
+msgstr "Paste the SVG content here (inline SVG)."
+
+msgid "Bayi Listesi"
+msgstr "Dealer List"
+
+msgid "İl seçip bayi ekleyin. Her il için birden fazla bayi ekleyebilirsiniz."
+msgstr "Select a province and add dealers. You can add multiple dealers per province."
+
+msgid "Bayi Ekle"
+msgstr "Add Dealer"
+
+msgid "Kaydet"
+msgstr "Save"
+
+msgid "Kaydedildi."
+msgstr "Saved."
+
+msgid "Firma"
+msgstr "Company"
+
+msgid "Yetkili"
+msgstr "Contact Person"
+
+msgid "Adres"
+msgstr "Address"
+
+msgid "Telefon"
+msgstr "Phone"
+
+msgid "Sil"
+msgstr "Remove"
+
+msgid "SVG henüz eklenmedi."
+msgstr "SVG is not added yet."
+
+msgid "Bir il seçin"
+msgstr "Select a province"
+
+msgid "Bayi ara (firma, ilçe, adres)"
+msgstr "Search dealers (company, district, address)"
+
+msgid "Yol Tarifi"
+msgstr "Directions"
+
+msgid "bayi bulundu"
+msgstr "dealers found"
+
+msgid "Bu ilde bayi bulunamadı"
+msgstr "No dealers found in this province"

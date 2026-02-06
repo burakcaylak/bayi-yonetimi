@@ -1,0 +1,60 @@
+msgid ""
+msgstr ""
+"Project-Id-Version: Bayiler 1.0.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: tr_TR\n"
+
+msgid "Türkiye Haritası (SVG)"
+msgstr "Türkiye Haritası (SVG)"
+
+msgid "SVG içeriğini buraya yapıştırın (inline SVG)."
+msgstr "SVG içeriğini buraya yapıştırın (inline SVG)."
+
+msgid "Bayi Listesi"
+msgstr "Bayi Listesi"
+
+msgid "İl seçip bayi ekleyin. Her il için birden fazla bayi ekleyebilirsiniz."
+msgstr "İl seçip bayi ekleyin. Her il için birden fazla bayi ekleyebilirsiniz."
+
+msgid "Bayi Ekle"
+msgstr "Bayi Ekle"
+
+msgid "Kaydet"
+msgstr "Kaydet"
+
+msgid "Kaydedildi."
+msgstr "Kaydedildi."
+
+msgid "Firma"
+msgstr "Firma"
+
+msgid "Yetkili"
+msgstr "Yetkili"
+
+msgid "Adres"
+msgstr "Adres"
+
+msgid "Telefon"
+msgstr "Telefon"
+
+msgid "Sil"
+msgstr "Sil"
+
+msgid "SVG henüz eklenmedi."
+msgstr "SVG henüz eklenmedi."
+
+msgid "Bir il seçin"
+msgstr "Bir il seçin"
+
+msgid "Bayi ara (firma, ilçe, adres)"
+msgstr "Bayi ara (firma, ilçe, adres)"
+
+msgid "Yol Tarifi"
+msgstr "Yol Tarifi"
+
+msgid "bayi bulundu"
+msgstr "bayi bulundu"
+
+msgid "Bu ilde bayi bulunamadı"
+msgstr "Bu ilde bayi bulunamadı"
